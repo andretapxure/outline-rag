@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.env
+.env.*
+.envrc
+
+# Tools / Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# Docker / Compose
+docker-compose.override.yml
+*.local.yml
+
+# Alembic (keep migrations, ignore caches)
+alembic/**/__pycache__/
+
+# Frontend (Vite/Node)
+web/node_modules/
+web/dist/
+web/.env
+web/.env.*
+web/npm-debug.log*
+web/yarn-error.log*
+
+
